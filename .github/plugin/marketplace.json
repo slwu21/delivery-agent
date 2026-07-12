@@ -1,0 +1,15 @@
+{
+  "name": "delivery-agent",
+  "description": "Capability-aware software delivery workflow.",
+  "owner": {"name": "slwu21", "url": "https://github.com/slwu21"},
+  "plugins": [
+    {
+      "name": "delivery-agent",
+      "description": "Plan, implement, review, verify, and hand off software changes.",
+      "source": "./",
+      "category": "productivity",
+      "tags": ["delivery", "planning", "tdd", "code-review", "verification"],
+      "skills": "skills/"
+    }
+  ]
+}

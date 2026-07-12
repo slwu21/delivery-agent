@@ -1,0 +1,6 @@
+{
+  "name": "delivery-agent",
+  "version": "0.1.0",
+  "description": "Capability-aware software delivery with explicit approval, evidence, review, verification, and human commit gates.",
+  "contextFileName": "AGENTS.md"
+}

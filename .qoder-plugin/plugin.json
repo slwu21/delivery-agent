@@ -1,0 +1,12 @@
+{
+  "name": "delivery-agent",
+  "version": "0.1.0",
+  "description": "Capability-aware software delivery with planning, implementation, review, verification, and human commit handoff.",
+  "author": {"name": "slwu21", "url": "https://github.com/slwu21"},
+  "homepage": "https://github.com/slwu21/delivery-agent",
+  "repository": "https://github.com/slwu21/delivery-agent",
+  "license": "MIT",
+  "keywords": ["delivery", "planning", "tdd", "code-review", "verification"],
+  "skills": "./skills/",
+  "rules": "./.qoder/rules/"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "delivery-agent",
+  "description": "Capability-aware planning, implementation, review, verification, and human commit handoff.",
+  "owner": {"name": "slwu21", "url": "https://github.com/slwu21"},
+  "plugins": [
+    {
+      "name": "delivery-agent",
+      "description": "Portable software delivery workflow with resumable evidence and explicit safety gates.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
