@@ -1,6 +1,15 @@
 # Delivery Agent
 
-Codex-first development delivery orchestration using native subagents, Superpowers, and optional CodeGraph/MCP tools.
+Agent-portable development delivery orchestration with capability-aware planning, implementation, review, verification, resumable evidence, and a human commit handoff.
+
+## Support
+
+| Tier | Hosts | Guarantees |
+| --- | --- | --- |
+| Orchestrated | Codex App/CLI with multi-agent and Python enabled | Resumable orchestration, isolated roles, independent reviews, verification, and repair loops. |
+| Instruction | Cursor, Windsurf, Cline, Kiro, Qoder rules, Copilot Chat, Antigravity rules, VS Code Codex, CodeWhale, Junie, Amp, Jules, Zed, Aider, and generic `AGENTS.md` readers | Workflow and safety guidance only; no automatic orchestration or independent-review guarantee. |
+
+See [Agent portability](docs/agent-portability.md) for adapter paths, activation instructions, and limitations. Native plugin and runtime adapters for additional hosts are planned for later phases.
 
 ## Installation
 
@@ -9,8 +18,8 @@ Codex-first development delivery orchestration using native subagents, Superpowe
 - A current Codex App or Codex CLI release with plugin support.
 - Git access to GitHub.
 - Python 3.10 or newer.
-- [Superpowers](https://github.com/obra/superpowers) installed.
 - Optional: CodeGraph, PostgreSQL MCP, Playwright, and Chrome MCP when a task needs them.
+- Optional: [Superpowers](https://github.com/obra/superpowers) for enhanced planning, TDD, debugging, review, and verification workflows.
 
 ### Codex CLI
 
@@ -59,6 +68,10 @@ Invoke the plugin explicitly in a new task:
 ```text
 @delivery-agent Implement this requirement, run independent review and verification, and stop at the human commit gate.
 ```
+
+### Instruction-tier hosts
+
+Use the matching generated adapter listed in [Agent portability](docs/agent-portability.md). These adapters guide the workflow but do not provide independent review or resumable orchestration by themselves.
 
 ## Safety Boundary
 

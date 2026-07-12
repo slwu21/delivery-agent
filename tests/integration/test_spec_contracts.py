@@ -1,3 +1,4 @@
+import json
 import subprocess
 import tempfile
 import unittest
@@ -82,6 +83,16 @@ class SpecificationContractTests(unittest.TestCase):
     def test_readme_does_not_require_superpowers(self):
         readme = Path("README.md").read_text()
         self.assertNotIn("[Superpowers](https://github.com/obra/superpowers) installed", readme)
+
+    def test_portability_docs_cover_every_phase_one_host(self):
+        matrix = json.loads(Path("adapters/hosts.json").read_text())
+        portability = Path("docs/agent-portability.md").read_text()
+        for host in matrix["hosts"]:
+            with self.subTest(host=host["id"]):
+                self.assertIn(host["display_name"], portability)
+                self.assertIn(host["adapter"], portability)
+        self.assertIn("Instruction tier", portability)
+        self.assertIn("does not provide independent review", portability)
 
     def test_cli_domain_errors_are_concise_without_tracebacks(self):
         invalid_task = subprocess.run(
