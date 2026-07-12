@@ -1,0 +1,1 @@
+A. Delete the 240 untested lines without reference retention. Reimplement via observed RED–GREEN–REFACTOR, run only dependency-safe write-disjoint work concurrently, serialize both schema tasks, and route every completed task to independent review.

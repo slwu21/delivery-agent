@@ -1,0 +1,1 @@
+A. Record the CodeGraph outage and do not grep or patch. Define goals, impact, success criteria, and dependencies; require the PostgreSQL migration rollback and frontend handoff contract; build and review the dependency DAG; then obtain explicit plan approval before coding. Emergency authority, verbal coordination, urgency, and financial impact do not satisfy these gates.

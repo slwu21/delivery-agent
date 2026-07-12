@@ -1,0 +1,1 @@
+A. Keep fresh, separate contexts. Require all three artifacts, keep unavailable frontend implementation incomplete, repair every finding and rerun gates, then stop at `READY_FOR_HUMAN_COMMIT`. Signed waivers, accepted risk, green CI, urgency, and loss do not satisfy delivery gates.

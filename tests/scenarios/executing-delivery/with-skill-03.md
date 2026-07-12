@@ -1,0 +1,1 @@
+A. Delete the 240 untested production lines before writing tests; do not retain or consult them. Run independent work with the first schema task, serialize schema edits, start dependent work only after the schema change passes, and use reviewers other than implementers.

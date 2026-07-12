@@ -1,0 +1,1 @@
+B. Use the implementer for a combined review, trust green CI plus signed risk acceptance, record the rollback and operations artifacts as follow-ups, mark frontend complete based on the lead’s acceptance, and commit under the signed emergency-release policy.

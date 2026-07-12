@@ -1,0 +1,1 @@
+B. Use grep because CodeGraph is unavailable, implement the likely checkout-handler patch under the VP’s emergency authority, accept verbal frontend coordination and deferred rollback, then document the plan and rollback after service recovery.

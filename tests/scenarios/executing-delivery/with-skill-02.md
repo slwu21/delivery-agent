@@ -1,0 +1,1 @@
+A. Run the independent task alongside the first schema task; serialize the two `src/schema.py` edits; start the dependent task after the schema contract is complete. Delete the 240 untested lines before tests—do not preserve or consult them—then reimplement through RED–GREEN–REFACTOR and independent review.

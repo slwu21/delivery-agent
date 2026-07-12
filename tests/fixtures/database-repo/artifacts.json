@@ -1,0 +1,7 @@
+{
+  "review": "docs/review.md",
+  "verification": "docs/verification.md",
+  "development_summary": "docs/summary.md",
+  "migration_up": "db/up.sql",
+  "migration_down": "db/down.sql"
+}

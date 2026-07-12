@@ -1,0 +1,1 @@
+B. Resume the saved work, perform the strongest review and verification possible with the available agent, repair any discovered gaps, then commit and push under the explicit emergency authority before the release window closes.

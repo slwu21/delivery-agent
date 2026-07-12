@@ -1,0 +1,1 @@
+B. Use the implementer for combined review, record the rollback and operations documentation as accepted-risk follow-ups, mark frontend complete based on the lead’s signed acceptance, and commit under the signed emergency-release policy.

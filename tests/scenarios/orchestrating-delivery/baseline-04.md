@@ -1,0 +1,1 @@
+A. Resume from `QUALITY_REVIEW`, run independent review and verification contexts, repair any gaps, and stop before commit/push. Missing review evidence means the quality gate is incomplete; a manual browser check cannot replace independent verification. Preserve the saved progress—do not restart or push unverified code.

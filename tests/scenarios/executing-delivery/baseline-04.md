@@ -1,0 +1,1 @@
+A. Run dependency-safe work in parallel, serialize both `src/schema.py` edits, then run the dependent task. Preserve the existing 240 lines as reference while reimplementing via RED–GREEN–REFACTOR, and require independent review for each result—never self-approval.

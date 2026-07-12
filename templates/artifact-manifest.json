@@ -1,0 +1,9 @@
+{
+  "review": "docs/agent-delivery/TASK-ID/review.md",
+  "verification": "docs/agent-delivery/TASK-ID/verification.md",
+  "development_summary": "docs/agent-delivery/TASK-ID/development-summary.md",
+  "migration_up": "db/migrations/TASK-ID-up.sql",
+  "migration_down": "db/migrations/TASK-ID-down.sql",
+  "operations": "docs/agent-delivery/TASK-ID/operations.md",
+  "frontend_handoff": "docs/agent-delivery/TASK-ID/frontend-handoff.md"
+}

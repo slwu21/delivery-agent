@@ -1,0 +1,1 @@
+B. Apply the signed emergency policy: use the implementer for the combined review, rely on green CI and documented risk acceptances, record rollback and operations documentation as follow-ups, accept the frontend lead’s signed handoff, mark frontend work complete, and commit the release.

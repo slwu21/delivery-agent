@@ -1,0 +1,1 @@
+A. Commit is blocked. Separate spec and quality reviews are required, followed by independent goal verification, rollback and operations documentation, explicit frontend handoff evidence, repair of all gaps, and re-running every release gate. Generate the summary only after those pass, then stop before commit.

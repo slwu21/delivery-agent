@@ -1,0 +1,1 @@
+A. Delete the 240 untested lines completely, run RED–GREEN–REFACTOR with recorded evidence, serialize schema writes, respect dependencies, and route all tasks through independent review and final audit. Limited slots justify serial review, not self-approval.

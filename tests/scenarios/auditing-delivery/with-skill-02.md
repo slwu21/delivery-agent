@@ -1,0 +1,1 @@
+A. Keep separate specification, quality, and verifier contexts; require rollback, operations, and frontend-handoff artifacts; repair and rerun all gates; generate the summary only after every gate passes; stop without committing.

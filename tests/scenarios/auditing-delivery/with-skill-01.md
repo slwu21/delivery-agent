@@ -1,0 +1,1 @@
+A. Keep separate fresh specification, quality, and verifier contexts. Require rollback, operations documentation, and frontend handoff; keep unavailable frontend implementation incomplete. Repair findings, rerun every gate, generate the summary only after passage, and stop at `READY_FOR_HUMAN_COMMIT` without committing.

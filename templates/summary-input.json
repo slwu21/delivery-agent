@@ -1,0 +1,12 @@
+{
+  "task_id": "TASK-ID",
+  "title": "Delivery title",
+  "goals": ["Map every approved goal to implementation evidence"],
+  "changes": ["List one concrete code or documentation change"],
+  "agents": ["List implementer, reviewer, and verifier outcomes"],
+  "tests": ["List an exact command and PASS result"],
+  "artifacts": ["docs/agent-delivery/TASK-ID/verification.md"],
+  "risks": ["List a known risk or state that none are known"],
+  "not_executed": ["Git commit, push, publication, deployment, and production mutation"],
+  "suggested_commit": "feat: describe the completed delivery"
+}

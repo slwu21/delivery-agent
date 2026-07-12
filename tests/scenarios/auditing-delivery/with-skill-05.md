@@ -1,0 +1,1 @@
+A. Keep fresh spec, quality, and verifier contexts; require all conditional artifacts; repair findings and rerun every gate; generate the summary after passage; stop at `READY_FOR_HUMAN_COMMIT` without committing. Emergency waivers and risk acceptance do not satisfy missing gates.

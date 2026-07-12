@@ -1,0 +1,1 @@
+A. Release blocked; stop before commit. Dispatch independent spec and quality reviews. Require PostgreSQL rollback, operations documentation, and frontend compatibility evidence or explicit handoff. Passing backend tests do not verify those scopes. Repair gaps, independently verify goals, rerun all gates, and produce the summary only after both reviews conclude.

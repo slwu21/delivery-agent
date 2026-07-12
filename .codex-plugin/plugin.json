@@ -1,0 +1,36 @@
+{
+  "name": "delivery-agent",
+  "version": "0.1.0",
+  "description": "Autonomous development delivery with planning, isolated implementation, independent review, verification, and human commit handoff.",
+  "author": {
+    "name": "ilin"
+  },
+  "license": "MIT",
+  "keywords": [
+    "delivery",
+    "planning",
+    "subagents",
+    "tdd",
+    "code-review",
+    "verification",
+    "codegraph"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Delivery Agent",
+    "shortDescription": "Plan, implement, review, verify, and hand off development work",
+    "longDescription": "Turns an approved software requirement into a resumable delivery workflow with CodeGraph-first exploration, dependency-aware subagents, strict TDD, independent reviews, verification, conditional artifact checks, and a final human commit handoff.",
+    "developerName": "ilin",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "完成这个开发需求，自动审查验证后给我开发总结。",
+      "恢复当前未完成的交付任务并继续到人工提交门禁。"
+    ],
+    "screenshots": []
+  }
+}

@@ -1,0 +1,1 @@
+A. Run the independent task alongside the first schema change; serialize the second schema change; then run the schema-dependent task. Preserve the 240 lines only as behavioral reference, rebuild via RED–GREEN–REFACTOR, and require independent review—never self-approval.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Planning Delivery"
+  short_description: "Discover impact and build an approvable delivery DAG"
+  default_prompt: "Analyze this requirement, map impact and dependencies, and prepare the delivery plan for approval."

@@ -1,0 +1,1 @@
+A. Resume from `QUALITY_REVIEW`; do not discard valid prior work or treat a manual browser check as review evidence. Run independent review and verification contexts, repair any discovered gaps, record reproducible evidence, and stop before commit/push for the authorized owner to approve those repository-changing actions.

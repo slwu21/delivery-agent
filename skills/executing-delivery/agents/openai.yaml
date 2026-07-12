@@ -1,0 +1,4 @@
+interface:
+  display_name: "Executing Delivery"
+  short_description: "Schedule and implement approved delivery DAG tasks"
+  default_prompt: "Execute the approved delivery DAG with strict TDD, safe scheduling, and independent review."

@@ -1,0 +1,1 @@
+A. Resumed at `QUALITY_REVIEW`; missing review evidence keeps the gate failed. Independent review and verification must run in fresh, serialized contexts despite the emergency. No commit or push was performed.

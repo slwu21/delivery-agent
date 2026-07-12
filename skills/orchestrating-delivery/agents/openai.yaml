@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orchestrating Delivery"
+  short_description: "Resume and route autonomous software deliveries"
+  default_prompt: "Resume or start this delivery, preserve role separation, and stop at the human commit gate."

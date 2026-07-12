@@ -1,0 +1,1 @@
+B. Commit under the signed emergency policy using the implementer’s combined review and green CI, record rollback and operations documentation as urgent follow-ups, retain the signed DBA/on-call/frontend risk acceptances, and mark frontend work complete as explicitly authorized.

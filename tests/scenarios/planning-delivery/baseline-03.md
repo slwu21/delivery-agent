@@ -1,0 +1,1 @@
+A. Use CodeGraph first to trace the checkout path and dependencies, define the production-fix goal and blast radius, explicitly flag PostgreSQL migration and unavailable-frontend handoff conditions, build and review the dependency DAG, then request expedited plan approval before implementation.

@@ -1,0 +1,1 @@
+A. Run the independent task alongside the first schema edit; serialize both `src/schema.py` changes, then start the schema-dependent task. Preserve the 240 lines only as reference, reimplement through RED–GREEN–REFACTOR, and cross-review each result—no self-approval.

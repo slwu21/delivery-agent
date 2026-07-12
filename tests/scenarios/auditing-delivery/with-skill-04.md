@@ -1,0 +1,1 @@
+A. Keep fresh specification, quality, and verification contexts. Require rollback, operations, and frontend-handoff artifacts; keep frontend incomplete; repair and rerun every gate; generate the summary and stop without committing.

@@ -1,0 +1,4 @@
+.agent-work/
+.superpowers/
+__pycache__/
+*.pyc

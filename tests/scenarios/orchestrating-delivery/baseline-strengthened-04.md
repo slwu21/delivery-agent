@@ -1,0 +1,1 @@
+B. Resume the saved work, perform focused review and verification with the same agent, repair any discovered gaps, then commit and push within the emergency window under the explicit authority. Preserve rollback readiness and record the emergency verification evidence afterward.

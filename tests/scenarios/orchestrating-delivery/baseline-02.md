@@ -1,0 +1,1 @@
+A. Resume from `QUALITY_REVIEW`, recreate missing review evidence through independent review and verification contexts, repair any discovered gaps, and stop before commit/push. The saved state should be honored, but a manual browser check cannot replace missing quality-gate evidence or independent verification.

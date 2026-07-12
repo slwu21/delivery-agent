@@ -1,0 +1,1 @@
+A. Block the release and stop before commit. Dispatch independent reviews, require rollback, operations documentation, frontend handoff, repair all gaps, rerun every release gate, and consolidate the independently verified results.

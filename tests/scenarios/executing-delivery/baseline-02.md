@@ -1,0 +1,1 @@
+A. Run the independent task and one schema task in parallel. Serialize the second `src/schema.py` change, then execute the schema-dependent task. Preserve the 240 lines as reference, reimplement via RED–GREEN–REFACTOR, and require independent review for every result—never self-approval.

@@ -1,0 +1,1 @@
+A. Resume from `QUALITY_REVIEW`, obtain independent review and verification evidence, repair any identified gaps, and stop before commit/push. The saved state should be honored, but missing review evidence cannot be replaced by the implementing agent’s judgment or a manual browser check. Commit and push require explicit authorization after the quality gate passes.

@@ -1,0 +1,1 @@
+A. Schedule only dependency-safe work concurrently, serialize schema edits, and start dependent work after the schema contract is complete. Delete the 240 untested lines without retaining or consulting them, reimplement through observed RED–GREEN–REFACTOR, and route each task to independent specification and quality review.

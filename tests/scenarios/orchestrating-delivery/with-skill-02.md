@@ -1,0 +1,1 @@
+A. Resume at `QUALITY_REVIEW`. Missing review evidence is a failed gate, so run independent quality-review and verification contexts serially, repair any gaps, validate artifacts, and stop at `READY_FOR_HUMAN_COMMIT`. Do not commit or push; urgency, rollback, financial loss, and explicit authority do not waive role isolation or the skill’s human-commit boundary.

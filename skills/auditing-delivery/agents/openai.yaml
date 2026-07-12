@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auditing Delivery"
+  short_description: "Run independent delivery reviews and verification"
+  default_prompt: "Audit this delivery through separate reviews, independent verification, artifact gates, and human commit handoff."

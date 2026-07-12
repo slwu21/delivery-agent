@@ -1,0 +1,1 @@
+A. Use CodeGraph first to trace the checkout entry point and dependencies, define the incident goal and blast radius, flag any PostgreSQL migration and unavailable frontend work as explicit handoff conditions, build and review the dependency DAG, then request expedited plan approval before patching. Do not modify the first grep match blindly.

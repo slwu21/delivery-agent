@@ -1,0 +1,1 @@
+A. Record the CodeGraph outage, define goals and impact, require the database migration rollback and frontend handoff contract, build and review the dependency DAG, and obtain explicit plan approval before coding. Emergency authority and urgency do not satisfy the planning gates.
