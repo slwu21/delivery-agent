@@ -5,7 +5,7 @@ description: Use when an approved development DAG must be implemented, integrate
 
 # Executing Delivery
 
-**REQUIRED SUB-SKILLS:** Use superpowers:subagent-driven-development and superpowers:test-driven-development. Use superpowers:systematic-debugging for every failure or unexpected result.
+Superpowers is optional. When available, use its subagent-driven-development, test-driven-development, and systematic-debugging skills. Otherwise enforce the same failing-test-first cycle, root-cause debugging, dependency scheduling, and fresh-role review contracts directly. A host without isolated subagents runs serially and must disclose that independent review is unavailable.
 
 ## Scheduling
 

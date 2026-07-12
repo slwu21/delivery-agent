@@ -9,6 +9,12 @@ description: Use when a software delivery request must be planned, resumed, dele
 
 Own state and routing; never collapse implementer, reviewer, verifier, or human committer into one role.
 
+## Capability Tier
+
+Read the active host adapter or `AGENTS.md` before starting. Use orchestrated mode only when isolated subagents and local Python processes are available. Use assisted mode when scripts run but independent roles cannot be proven. On instruction-tier hosts, disclose that the host does not provide automatic orchestration, resumable state, or independent review; guide the workflow without claiming those guarantees.
+
+Superpowers is optional. Reuse compatible Superpowers skills when installed, but enforce this plugin's approval, TDD, review, verification, evidence, and human commit gates without them.
+
 ## Entry
 
 1. Locate the repository root and active `.agent-work/*/state.json`.

@@ -5,7 +5,7 @@ description: Use when a development request lacks an approved requirement specif
 
 # Planning Delivery
 
-**REQUIRED SUB-SKILLS:** Use superpowers:brainstorming, then superpowers:writing-plans.
+Superpowers is optional. When available, use its brainstorming and writing-plans skills. Otherwise perform the discovery, one-question-at-a-time clarification, alternatives, reviewed design, and exact implementation planning defined below before implementation.
 
 ## Discovery
 

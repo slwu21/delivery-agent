@@ -5,6 +5,10 @@ description: Use when implementation needs specification review, code-quality re
 
 # Auditing Delivery
 
+## Capability Tier
+
+Superpowers is optional. Use compatible review and verification skills when installed. Without isolated reviewer and verifier contexts, label the result assisted rather than independent, preserve all artifact and evidence checks, and require human independent review before `READY_FOR_HUMAN_COMMIT`.
+
 ## Separate Gates
 
 1. A fresh specification reviewer checks each requirement, scope boundary, impact, and conditional artifact. Output `PASS` or findings with severity, file/line or expected path, reason, and acceptance check.

@@ -72,6 +72,17 @@ class SpecificationContractTests(unittest.TestCase):
         self.assertIn("even with explicit or emergency authority", readme)
         self.assertIn("final commit is always performed by a human", readme)
 
+    def test_superpowers_is_optional_across_delivery_skills(self):
+        skill_paths = sorted(Path("skills").glob("*/SKILL.md"))
+        combined = "\n".join(path.read_text() for path in skill_paths)
+        self.assertNotIn("REQUIRED SUB-SKILLS", combined)
+        self.assertIn("Superpowers is optional", combined)
+        self.assertIn("instruction", Path("skills/orchestrating-delivery/SKILL.md").read_text())
+
+    def test_readme_does_not_require_superpowers(self):
+        readme = Path("README.md").read_text()
+        self.assertNotIn("[Superpowers](https://github.com/obra/superpowers) installed", readme)
+
     def test_cli_domain_errors_are_concise_without_tracebacks(self):
         invalid_task = subprocess.run(
             ["python3", "scripts/task_state.py", "init", "/tmp", "bad/id"],
