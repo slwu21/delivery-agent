@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "hosts": [
+    {"id":"generic","display_name":"Generic agents","distribution":"repository instructions","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":"AGENTS.md","format":"plain"},
+    {"id":"cursor","display_name":"Cursor","distribution":"copied rule","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":".cursor/rules/delivery-agent.mdc","format":"cursor"},
+    {"id":"windsurf","display_name":"Windsurf","distribution":"copied rule","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":".windsurf/rules/delivery-agent.md","format":"plain"},
+    {"id":"cline","display_name":"Cline","distribution":"copied rule","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":".clinerules/delivery-agent.md","format":"plain"},
+    {"id":"kiro","display_name":"Kiro","distribution":"copied rule","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":".kiro/steering/delivery-agent.md","format":"kiro"},
+    {"id":"qoder","display_name":"Qoder","distribution":"copied rule","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":".qoder/rules/delivery-agent.md","format":"plain"},
+    {"id":"github-copilot-chat","display_name":"GitHub Copilot Chat","distribution":"repository instructions","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":".github/copilot-instructions.md","format":"plain"},
+    {"id":"antigravity","display_name":"Antigravity","distribution":"copied rule","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":".agents/rules/delivery-agent.md","format":"plain"},
+    {"id":"vscode-codex","display_name":"VS Code Codex extension","distribution":"repository instructions","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":"AGENTS.md","format":"plain"},
+    {"id":"codewhale","display_name":"CodeWhale","distribution":"repository instructions","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":"AGENTS.md","format":"plain"},
+    {"id":"junie","display_name":"JetBrains Junie","distribution":"repository instructions","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":"AGENTS.md","format":"plain"},
+    {"id":"amp","display_name":"Amp","distribution":"repository instructions","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":"AGENTS.md","format":"plain"},
+    {"id":"jules","display_name":"Jules","distribution":"repository instructions","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":"AGENTS.md","format":"plain"},
+    {"id":"zed","display_name":"Zed","distribution":"repository instructions","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":"AGENTS.md","format":"plain"},
+    {"id":"aider","display_name":"Aider","distribution":"repository instructions","skills":false,"commands":false,"hooks":false,"subagents":false,"local_processes":false,"tier":"instruction","adapter":"AGENTS.md","format":"plain"}
+  ]
+}
