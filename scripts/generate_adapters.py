@@ -21,6 +21,8 @@ def render_outputs(root: Path) -> dict[Path, str]:
     payload = json.loads((root / "adapters/hosts.json").read_text())
     outputs: dict[Path, str] = {}
     for host in payload["hosts"]:
+        if not host.get("generated", False):
+            continue
         path = Path(host["adapter"])
         rendered = _wrap(root, core, host["format"])
         previous = outputs.setdefault(path, rendered)

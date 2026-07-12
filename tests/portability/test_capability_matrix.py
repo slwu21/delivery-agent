@@ -13,22 +13,55 @@ class CapabilityMatrixTests(unittest.TestCase):
         self.payload = json.loads(MATRIX.read_text())
         self.hosts = self.payload["hosts"]
 
-    def test_phase_one_host_set_is_complete(self):
+    def test_supported_host_set_is_complete(self):
         expected = {
             "generic", "cursor", "windsurf", "cline", "kiro", "qoder",
             "github-copilot-chat", "antigravity", "vscode-codex",
             "codewhale", "junie", "amp", "jules", "zed", "aider",
+            "codex", "claude-code", "github-copilot-cli", "gemini-cli",
+            "devin-cli", "openclaw", "swival",
         }
         self.assertEqual({host["id"] for host in self.hosts}, expected)
 
     def test_instruction_hosts_do_not_overclaim_capabilities(self):
         for host in self.hosts:
+            if host["tier"] != "instruction":
+                continue
             with self.subTest(host=host["id"]):
-                self.assertEqual(host["tier"], "instruction")
-                for capability in (
-                    "skills", "commands", "hooks", "subagents", "local_processes"
-                ):
-                    self.assertIs(host[capability], False)
+                self.assertFalse(host["subagents"])
+                self.assertFalse(host["local_processes"])
+
+    def test_phase_two_native_hosts_are_declared(self):
+        expected = {
+            "codex", "claude-code", "github-copilot-cli", "gemini-cli",
+            "antigravity", "devin-cli", "qoder", "openclaw", "swival",
+        }
+        by_id = {host["id"]: host for host in self.hosts}
+        self.assertTrue(expected <= set(by_id))
+        self.assertEqual(by_id["codex"]["tier"], "orchestrated")
+        self.assertEqual(by_id["claude-code"]["tier"], "orchestrated")
+        for host_id in (
+            "github-copilot-cli", "gemini-cli", "antigravity",
+            "devin-cli", "qoder",
+        ):
+            self.assertEqual(by_id[host_id]["tier"], "assisted")
+        for host_id in ("openclaw", "swival"):
+            self.assertEqual(by_id[host_id]["tier"], "instruction")
+
+    def test_advertised_tiers_have_required_capabilities(self):
+        for host in self.hosts:
+            with self.subTest(host=host["id"]):
+                if host["tier"] == "orchestrated":
+                    self.assertTrue(host["skills"])
+                    self.assertTrue(host["subagents"])
+                    self.assertTrue(host["local_processes"])
+                elif host["tier"] == "assisted":
+                    self.assertTrue(host["skills"] or host["commands"])
+                    self.assertTrue(host["local_processes"])
+                elif host["tier"] == "instruction":
+                    self.assertFalse(host["subagents"])
+                else:
+                    self.fail(f"unknown tier: {host['tier']}")
 
     def test_adapter_formats_and_paths_are_valid(self):
         allowed_formats = {"plain", "cursor", "kiro"}
@@ -38,6 +71,7 @@ class CapabilityMatrixTests(unittest.TestCase):
                 path = Path(host["adapter"])
                 self.assertFalse(path.is_absolute())
                 self.assertNotIn("..", path.parts)
+                self.assertIsInstance(host["generated"], bool)
 
     def test_core_states_instruction_tier_limitations(self):
         core = CORE.read_text()
