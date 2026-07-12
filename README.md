@@ -6,10 +6,11 @@ Agent-portable development delivery orchestration with capability-aware planning
 
 | Tier | Hosts | Guarantees |
 | --- | --- | --- |
-| Orchestrated | Codex App/CLI with multi-agent and Python enabled | Resumable orchestration, isolated roles, independent reviews, verification, and repair loops. |
-| Instruction | Cursor, Windsurf, Cline, Kiro, Qoder rules, Copilot Chat, Antigravity rules, VS Code Codex, CodeWhale, Junie, Amp, Jules, Zed, Aider, and generic `AGENTS.md` readers | Workflow and safety guidance only; no automatic orchestration or independent-review guarantee. |
+| Orchestrated | Codex App/CLI and Claude Code with isolated subagents and Python enabled | Resumable orchestration, isolated roles, independent reviews, verification, and repair loops. |
+| Assisted | GitHub Copilot CLI, Gemini CLI, Antigravity, Devin CLI, and Qoder with local scripts enabled | Skills, state, artifact checks, and guided review; no independent-review guarantee without isolated roles. |
+| Instruction | OpenClaw, Swival, Cursor, Windsurf, Cline, Kiro, Copilot Chat, VS Code Codex, CodeWhale, Junie, Amp, Jules, Zed, Aider, and generic `AGENTS.md` readers | Workflow and safety guidance only; no automatic orchestration or independent-review guarantee. |
 
-See [Agent portability](docs/agent-portability.md) for adapter paths, activation instructions, and limitations. Native plugin and runtime adapters for additional hosts are planned for later phases.
+See [Agent portability](docs/agent-portability.md) for adapter paths, activation instructions, and limitations.
 
 ## Installation
 
@@ -40,6 +41,56 @@ Start a new Codex task after installation so the plugin skills are loaded.
 ### Codex App
 
 After registering the marketplace with the CLI command above, open **Plugins** in the Codex sidebar, find **Delivery Agent**, click **+**, and follow the prompts. Start a new task after installation.
+
+### Claude Code
+
+Send these as two separate prompts:
+
+```text
+/plugin marketplace add slwu21/delivery-agent
+/plugin install delivery-agent@delivery-agent
+```
+
+Start a new Claude Code session after installation.
+
+### GitHub Copilot CLI
+
+```bash
+copilot plugin marketplace add slwu21/delivery-agent
+copilot plugin install delivery-agent@delivery-agent
+```
+
+### Gemini CLI and Antigravity
+
+```bash
+gemini extensions install https://github.com/slwu21/delivery-agent
+agy plugin install https://github.com/slwu21/delivery-agent
+```
+
+Each command installs the same repository for its host. Start a new session afterward.
+
+### Devin CLI
+
+```bash
+devin plugins install slwu21/delivery-agent
+```
+
+### Qoder
+
+Qoder reads this repository's `AGENTS.md` automatically. For per-project activation, copy `.qoder/rules/delivery-agent.md` into the target project's `.qoder/rules/`. The `.qoder-plugin/plugin.json` manifest also exposes the shared `skills/` directory.
+
+### OpenClaw
+
+Copy the four directories under `.openclaw/skills/` into `~/.openclaw/skills/`. This repository-direct path does not require ClawHub.
+
+### Swival
+
+```bash
+swival skills add --global https://github.com/slwu21/delivery-agent
+swival skills add delivery-agent
+```
+
+The first command stages the repository skill collection; the second activates it in the current project.
 
 ### Verify the installation
 

@@ -38,6 +38,22 @@ Loads workflow guidance only. It does not provide independent review, isolated s
 
 All Phase 1 entries are instruction tier. They preserve planning, evidence, artifact, and safety guidance but cannot claim the full Codex plugin guarantees.
 
+## Phase 2 native adapters
+
+| Host | Adapter | Install or activation | Tier |
+| --- | --- | --- | --- |
+| Codex App/CLI | `.codex-plugin/plugin.json` | `codex plugin marketplace add slwu21/delivery-agent` then `codex plugin add delivery-agent@delivery-agent` | Orchestrated when isolated subagents and Python are enabled |
+| Claude Code | `.claude-plugin/plugin.json` | `/plugin marketplace add slwu21/delivery-agent` then `/plugin install delivery-agent@delivery-agent` | Orchestrated when isolated subagents and local commands are enabled |
+| GitHub Copilot CLI | `.github/plugin/plugin.json` | `copilot plugin marketplace add slwu21/delivery-agent` then `copilot plugin install delivery-agent@delivery-agent` | Assisted |
+| Gemini CLI | `gemini-extension.json` | `gemini extensions install https://github.com/slwu21/delivery-agent` | Assisted |
+| Antigravity | `gemini-extension.json` | `agy plugin install https://github.com/slwu21/delivery-agent` | Assisted |
+| Devin CLI | `.devin-plugin/plugin.json` | `devin plugins install slwu21/delivery-agent` | Assisted |
+| Qoder | `.qoder-plugin/plugin.json` | Run from this checkout or copy `.qoder/rules/delivery-agent.md` into a target project | Assisted |
+| OpenClaw | `.openclaw/skills` | Copy `.openclaw/skills/*` into `~/.openclaw/skills/` | Instruction |
+| Swival | `skills` | `swival skills add --global https://github.com/slwu21/delivery-agent`, then `swival skills add delivery-agent` | Instruction |
+
+OpenClaw and Swival remain instruction tier until their local-process and isolated-role capabilities are verified. Assisted hosts may run the shared Python scripts but must not describe same-context or sequential review as independent review.
+
 ## Maintenance
 
 Edit `core/delivery-agent.md`, then run:
@@ -47,4 +63,4 @@ python3 scripts/generate_adapters.py
 python3 scripts/generate_adapters.py --check
 ```
 
-Do not hand-edit generated adapters. Native plugin manifests and runtime adapters arrive in Phases 2 and 3.
+Do not hand-edit generated adapters. Phase 2 native manifests and OpenClaw packages are maintained alongside the generated Phase 1 adapters; package-manager distribution remains a later phase.

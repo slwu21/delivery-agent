@@ -84,7 +84,7 @@ class SpecificationContractTests(unittest.TestCase):
         readme = Path("README.md").read_text()
         self.assertNotIn("[Superpowers](https://github.com/obra/superpowers) installed", readme)
 
-    def test_portability_docs_cover_every_phase_one_host(self):
+    def test_portability_docs_cover_every_supported_host(self):
         matrix = json.loads(Path("adapters/hosts.json").read_text())
         portability = Path("docs/agent-portability.md").read_text()
         for host in matrix["hosts"]:
@@ -93,6 +93,25 @@ class SpecificationContractTests(unittest.TestCase):
                 self.assertIn(host["adapter"], portability)
         self.assertIn("Instruction tier", portability)
         self.assertIn("does not provide independent review", portability)
+
+        readme = Path("README.md").read_text()
+        for command in (
+            "/plugin marketplace add slwu21/delivery-agent",
+            "copilot plugin marketplace add slwu21/delivery-agent",
+            "gemini extensions install https://github.com/slwu21/delivery-agent",
+            "agy plugin install https://github.com/slwu21/delivery-agent",
+            "devin plugins install slwu21/delivery-agent",
+            "swival skills add --global https://github.com/slwu21/delivery-agent",
+        ):
+            self.assertIn(command, readme)
+
+    def test_phase_two_docs_do_not_overclaim_unverified_hosts(self):
+        readme = Path("README.md").read_text()
+        portability = Path("docs/agent-portability.md").read_text()
+        self.assertIn("Assisted", readme)
+        self.assertIn("OpenClaw", portability)
+        self.assertIn("instruction tier", portability)
+        self.assertIn("independent review", portability)
 
     def test_cli_domain_errors_are_concise_without_tracebacks(self):
         invalid_task = subprocess.run(
