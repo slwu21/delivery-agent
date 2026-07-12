@@ -2,12 +2,63 @@
 
 Codex-first development delivery orchestration using native subagents, Superpowers, and optional CodeGraph/MCP tools.
 
-## Prerequisites
+## Installation
 
-- Codex with multi-agent support enabled.
-- Superpowers installed.
+### Prerequisites
+
+- A current Codex App or Codex CLI release with plugin support.
+- Git access to GitHub.
 - Python 3.10 or newer.
+- [Superpowers](https://github.com/obra/superpowers) installed.
 - Optional: CodeGraph, PostgreSQL MCP, Playwright, and Chrome MCP when a task needs them.
+
+### Codex CLI
+
+Register this repository as a Git marketplace:
+
+```bash
+codex plugin marketplace add slwu21/delivery-agent --ref main
+```
+
+Install Delivery Agent from the registered marketplace:
+
+```bash
+codex plugin add delivery-agent@delivery-agent
+```
+
+Start a new Codex task after installation so the plugin skills are loaded.
+
+### Codex App
+
+After registering the marketplace with the CLI command above, open **Plugins** in the Codex sidebar, find **Delivery Agent**, click **+**, and follow the prompts. Start a new task after installation.
+
+### Verify the installation
+
+```bash
+codex plugin marketplace list
+codex plugin list --marketplace delivery-agent
+```
+
+Both commands should list `delivery-agent`.
+
+### Update
+
+Refresh the Git marketplace snapshot, then reinstall the plugin:
+
+```bash
+codex plugin marketplace upgrade delivery-agent
+codex plugin add delivery-agent@delivery-agent
+```
+
+Start a new Codex task to load the updated version.
+
+### First use
+
+Invoke the plugin explicitly in a new task:
+
+```text
+@delivery-agent Implement this requirement, run independent review and verification, and stop at the human commit gate.
+```
 
 ## Safety Boundary
 

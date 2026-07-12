@@ -1,0 +1,20 @@
+{
+  "name": "delivery-agent",
+  "interface": {
+    "displayName": "Delivery Agent"
+  },
+  "plugins": [
+    {
+      "name": "delivery-agent",
+      "source": {
+        "source": "url",
+        "url": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
